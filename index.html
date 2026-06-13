@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página educativa sobre el sistema operativo Linux Mint - Presentación universitaria">
+  <title>Linux Mint | Sistema Operativo de Código Abierto</title>
+
+  <!-- Tipografía moderna desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Iconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       BARRA DE NAVEGACIÓN FIJA
+       ============================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <a href="#inicio" class="navbar__logo">
+        <i class="fab fa-linux"></i>
+        <span>Linux <strong>Mint</strong></span>
+      </a>
+
+      <!-- Botón menú móvil -->
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu">
+        <ul class="navbar__list">
+          <li><a href="#introduccion" class="navbar__link">Introducción</a></li>
+          <li><a href="#historia" class="navbar__link">Historia</a></li>
+          <li><a href="#caracteristicas" class="navbar__link">Características</a></li>
+          <li><a href="#escritorios" class="navbar__link">Escritorios</a></li>
+          <li><a href="#requisitos" class="navbar__link">Requisitos</a></li>
+          <li><a href="#aplicaciones" class="navbar__link">Aplicaciones</a></li>
+          <li><a href="#seguridad" class="navbar__link">Seguridad</a></li>
+          <li><a href="#comparacion" class="navbar__link">Comparación</a></li>
+          <li><a href="#galeria" class="navbar__link">Galería</a></li>
+          <li><a href="#conclusion" class="navbar__link">Conclusión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         1. HERO SECTION
+         ============================================ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg-pattern"></div>
+      <div class="container hero__container">
+        <div class="hero__content fade-in">
+          <span class="hero__badge">
+            <i class="fas fa-graduation-cap"></i> Presentación Universitaria
+          </span>
+          <h1 class="hero__title">Linux Mint</h1>
+          <p class="hero__subtitle">
+            El sistema operativo libre, elegante y accesible que combina la potencia de GNU/Linux
+            con una experiencia de usuario intuitiva para todos.
+          </p>
+          <div class="hero__actions">
+            <a href="#introduccion" class="btn btn--primary">
+              <i class="fas fa-arrow-down"></i> Explorar contenido
+            </a>
+            <a href="#historia" class="btn btn--outline">
+              <i class="fas fa-book-open"></i> Conocer su historia
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual fade-in">
+          <!-- Ilustración SVG representativa de Linux Mint -->
+          <div class="hero__illustration">
+            <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustración de Linux Mint">
+              <defs>
+                <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#86BE43"/>
+                  <stop offset="100%" style="stop-color:#4A6741"/>
+                </linearGradient>
+                <filter id="shadow">
+                  <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+                </filter>
+              </defs>
+              <!-- Monitor -->
+              <rect x="40" y="30" width="320" height="200" rx="12" fill="#2d3436" filter="url(#shadow)"/>
+              <rect x="50" y="40" width="300" height="170" rx="6" fill="url(#mintGrad)"/>
+              <!-- Barra de tareas -->
+              <rect x="50" y="185" width="300" height="25" rx="0" fill="#1e272e" opacity="0.9"/>
+              <circle cx="65" cy="197" r="6" fill="#86BE43"/>
+              <circle cx="85" cy="197" r="6" fill="#fff" opacity="0.6"/>
+              <circle cx="105" cy="197" r="6" fill="#fff" opacity="0.6"/>
+              <!-- Logo Tux estilizado -->
+              <ellipse cx="200" cy="115" rx="45" ry="50" fill="#1a1a2e"/>
+              <ellipse cx="200" cy="105" rx="35" ry="38" fill="#fff"/>
+              <ellipse cx="185" cy="95" rx="8" ry="10" fill="#1a1a2e"/>
+              <ellipse cx="215" cy="95" rx="8" ry="10" fill="#1a1a2e"/>
+              <ellipse cx="186" cy="93" rx="3" ry="4" fill="#fff"/>
+              <ellipse cx="216" cy="93" rx="3" ry="4" fill="#fff"/>
+              <ellipse cx="200" cy="115" rx="6" ry="4" fill="#f39c12"/>
+              <!-- Base del monitor -->
+              <rect x="170" y="230" width="60" height="8" rx="4" fill="#636e72"/>
+              <rect x="150" y="238" width="100" height="6" rx="3" fill="#636e72"/>
+              <!-- Hoja de menta decorativa -->
+              <path d="M320 80 Q350 60 360 90 Q355 110 330 100 Q310 95 320 80" fill="#86BE43" opacity="0.8"/>
+              <path d="M80 160 Q50 140 40 170 Q45 190 70 180 Q90 175 80 160" fill="#4A6741" opacity="0.8"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <a href="#introduccion" aria-label="Desplazarse hacia abajo">
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================
+         2. INTRODUCCIÓN
+         ============================================ -->
+    <section class="section" id="introduccion">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">¿Qué es?</span>
+          <h2 class="section__title">Introducción a Linux Mint</h2>
+          <div class="section__divider"></div>
+        </div>
+        <div class="intro__grid">
+          <div class="intro__text fade-in">
+            <p>
+              <strong>Linux Mint</strong> es una distribución de GNU/Linux orientada al escritorio,
+              diseñada para ofrecer un sistema operativo moderno, potente y fácil de usar. Surgió con
+              la misión de proporcionar una alternativa accesible a sistemas propietarios, sin sacrificar
+              rendimiento ni estabilidad.
+            </p>
+            <p>
+              Su origen se remonta a <strong>2006</strong>, cuando Clement Lefebvre decidió crear una
+              distribución basada en Ubuntu que mejorara la experiencia del usuario con complementos
+              adicionales, códecs multimedia y un entorno gráfico pulido desde el primer arranque.
+            </p>
+            <p>
+              El propósito fundamental de Linux Mint es democratizar el acceso a la tecnología libre:
+              permitir que cualquier persona, independientemente de su nivel técnico, pueda disfrutar
+              de un sistema operativo seguro, gratuito y altamente personalizable.
+            </p>
+          </div>
+          <div class="intro__highlights fade-in">
+            <div class="highlight-card">
+              <i class="fas fa-leaf"></i>
+              <h3>Filosofía Libre</h3>
+              <p>Basado en los principios del software libre y de código abierto.</p>
+            </div>
+            <div class="highlight-card">
+              <i class="fas fa-users"></i>
+              <h3>Para Todos</h3>
+              <p>Diseñado para usuarios domésticos, estudiantes y profesionales.</p>
+            </div>
+            <div class="highlight-card">
+              <i class="fas fa-globe"></i>
+              <h3>Comunidad Global</h3>
+              <p>Respaldado por una comunidad internacional activa y colaborativa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         3. HISTORIA
+         ============================================ -->
+    <section class="section section--alt" id="historia">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Cronología</span>
+          <h2 class="section__title">Historia de Linux Mint</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="history__content">
+          <div class="history__info fade-in">
+            <div class="history__meta">
+              <div class="meta-item">
+                <i class="fas fa-calendar-alt"></i>
+                <div>
+                  <strong>Fecha de creación</strong>
+                  <span>27 de agosto de 2006</span>
+                </div>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-user-tie"></i>
+                <div>
+                  <strong>Desarrollador principal</strong>
+                  <span>Clement Lefebvre y el equipo de Linux Mint</span>
+                </div>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-code-branch"></i>
+                <div>
+                  <strong>Base tecnológica</strong>
+                  <span>Ubuntu (basado en Debian)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Línea de tiempo -->
+          <div class="timeline fade-in">
+            <div class="timeline__item">
+              <div class="timeline__marker"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2006</span>
+                <h3>Nacimiento del proyecto</h3>
+                <p>Lanzamiento de la primera versión basada en Kubuntu, con el objetivo de ofrecer una experiencia más completa que Ubuntu estándar.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__marker"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2007</span>
+                <h3>Transición a Ubuntu</h3>
+                <p>Migración completa a Ubuntu como base, incorporando el entorno GNOME y herramientas propias como mintInstall y mintMenu.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__marker"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2011</span>
+                <h3>Desarrollo de Cinnamon</h3>
+                <p>Creación del entorno de escritorio Cinnamon tras la transición de GNOME 2 a GNOME 3, ofreciendo una interfaz tradicional y moderna.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__marker"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2016</span>
+                <h3>Edición LMDE</h3>
+                <p>Fortalecimiento de Linux Mint Debian Edition (LMDE), una variante basada directamente en Debian para mayor independencia.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__marker"></div>
+              <div class="timeline__content">
+                <span class="timeline__year">2024</span>
+                <h3>Mint 22 "Wilma"</h3>
+                <p>Continúa como una de las distribuciones Linux más populares del mundo, con tres entornos de escritorio y soporte a largo plazo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="history__relations fade-in">
+            <h3><i class="fas fa-project-diagram"></i> Relación con Ubuntu y Debian</h3>
+            <p>
+              Linux Mint se construye sobre los hombros de gigantes. Su edición principal utiliza los
+              repositorios y la infraestructura de <strong>Ubuntu</strong>, que a su vez deriva de
+              <strong>Debian</strong>. Esta cadena garantiza estabilidad, amplio soporte de hardware y
+              acceso a miles de paquetes de software. La edición LMDE (Linux Mint Debian Edition) se
+              basa directamente en Debian, ofreciendo una alternativa más cercana al upstream.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         4. CARACTERÍSTICAS PRINCIPALES
+         ============================================ -->
+    <section class="section" id="caracteristicas">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Destacados</span>
+          <h2 class="section__title">Características Principales</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-code"></i></div>
+            <h3>Código Abierto</h3>
+            <p>Todo el sistema y sus componentes son de libre acceso, auditable y modificable por la comunidad.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-hand-holding-dollar"></i></div>
+            <h3>Gratuito</h3>
+            <p>Sin costos de licencia. Descarga, instala y distribuye libremente sin restricciones económicas.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-shield-halved"></i></div>
+            <h3>Seguro</h3>
+            <p>Arquitectura robusta con gestión de permisos, actualizaciones frecuentes y baja exposición a malware.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-anchor"></i></div>
+            <h3>Estable</h3>
+            <p>Basado en versiones LTS de Ubuntu, garantizando un sistema confiable para uso diario y profesional.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+            <h3>Fácil de Usar</h3>
+            <p>Interfaz intuitiva, instalación guiada y configuración lista para usar desde el primer arranque.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-palette"></i></div>
+            <h3>Personalizable</h3>
+            <p>Temas, iconos, paneles y extensiones permiten adaptar el escritorio a cada preferencia.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-gauge-high"></i></div>
+            <h3>Buen Rendimiento</h3>
+            <p>Optimizado para funcionar fluidamente en hardware moderno y equipos con recursos limitados.</p>
+          </article>
+          <article class="feature-card fade-in">
+            <div class="feature-card__icon"><i class="fas fa-people-group"></i></div>
+            <h3>Comunidad Activa</h3>
+            <p>Foros, documentación wiki y contribuidores globales que brindan soporte continuo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         5. ENTORNOS DE ESCRITORIO
+         ============================================ -->
+    <section class="section section--alt" id="escritorios">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Interfaces</span>
+          <h2 class="section__title">Entornos de Escritorio</h2>
+          <div class="section__divider"></div>
+          <p class="section__description">
+            Linux Mint ofrece tres variantes oficiales, cada una con un entorno de escritorio diferente
+            para adaptarse a distintas necesidades y hardware.
+          </p>
+        </div>
+
+        <div class="desktops__grid">
+          <!-- Cinnamon -->
+          <article class="desktop-card fade-in">
+            <div class="desktop-card__header desktop-card__header--cinnamon">
+              <i class="fas fa-star"></i>
+              <h3>Cinnamon</h3>
+              <span class="desktop-card__badge">Recomendado</span>
+            </div>
+            <div class="desktop-card__body">
+              <p class="desktop-card__desc">
+                Entorno moderno y elegante desarrollado por el equipo de Linux Mint. Combina la familiaridad
+                de un escritorio tradicional con efectos visuales contemporáneos y alta personalización.
+              </p>
+              <div class="desktop-card__section">
+                <h4><i class="fas fa-check-circle"></i> Ventajas</h4>
+                <ul>
+                  <li>Interfaz moderna e intuitiva</li>
+                  <li>Altamente personalizable</li>
+                  <li>Desarrollo activo por el equipo Mint</li>
+                  <li>Excelente integración con el sistema</li>
+                </ul>
+              </div>
+              <div class="desktop-card__resources">
+                <h4><i class="fas fa-microchip"></i> Consumo de recursos</h4>
+                <div class="resource-bar">
+                  <div class="resource-bar__fill" style="width: 60%"></div>
+                </div>
+                <span class="resource-label">Moderado — ~800 MB RAM en reposo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- MATE -->
+          <article class="desktop-card fade-in">
+            <div class="desktop-card__header desktop-card__header--mate">
+              <i class="fas fa-desktop"></i>
+              <h3>MATE</h3>
+              <span class="desktop-card__badge">Clásico</span>
+            </div>
+            <div class="desktop-card__body">
+              <p class="desktop-card__desc">
+                Continuación del legendario GNOME 2. Ofrece una experiencia de escritorio clásica,
+                ligera y probada, ideal para quienes prefieren simplicidad y eficiencia.
+              </p>
+              <div class="desktop-card__section">
+                <h4><i class="fas fa-check-circle"></i> Ventajas</h4>
+                <ul>
+                  <li>Interfaz familiar y sencilla</li>
+                  <li>Muy estable y maduro</li>
+                  <li>Bajo consumo de recursos</li>
+                  <li>Ideal para equipos antiguos</li>
+                </ul>
+              </div>
+              <div class="desktop-card__resources">
+                <h4><i class="fas fa-microchip"></i> Consumo de recursos</h4>
+                <div class="resource-bar">
+                  <div class="resource-bar__fill resource-bar__fill--low" style="width: 35%"></div>
+                </div>
+                <span class="resource-label">Bajo — ~500 MB RAM en reposo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Xfce -->
+          <article class="desktop-card fade-in">
+            <div class="desktop-card__header desktop-card__header--xfce">
+              <i class="fas fa-feather"></i>
+              <h3>Xfce</h3>
+              <span class="desktop-card__badge">Ligero</span>
+            </div>
+            <div class="desktop-card__body">
+              <p class="desktop-card__desc">
+                Entorno ultraligero enfocado en la velocidad y eficiencia. Perfecto para hardware
+                modesto o usuarios que priorizan el rendimiento sobre los efectos visuales.
+              </p>
+              <div class="desktop-card__section">
+                <h4><i class="fas fa-check-circle"></i> Ventajas</h4>
+                <ul>
+                  <li>Mínimo consumo de recursos</li>
+                  <li>Arranque y respuesta muy rápidos</li>
+                  <li>Estable y confiable</li>
+                  <li>Perfecto para portátiles antiguos</li>
+                </ul>
+              </div>
+              <div class="desktop-card__resources">
+                <h4><i class="fas fa-microchip"></i> Consumo de recursos</h4>
+                <div class="resource-bar">
+                  <div class="resource-bar__fill resource-bar__fill--low" style="width: 25%"></div>
+                </div>
+                <span class="resource-label">Muy bajo — ~400 MB RAM en reposo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         6. REQUISITOS DEL SISTEMA
+         ============================================ -->
+    <section class="section" id="requisitos">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Hardware</span>
+          <h2 class="section__title">Requisitos del Sistema</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="table-wrapper fade-in">
+          <table class="requirements-table">
+            <thead>
+              <tr>
+                <th>Componente</th>
+                <th><i class="fas fa-arrow-down"></i> Requisitos Mínimos</th>
+                <th><i class="fas fa-star"></i> Requisitos Recomendados</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><i class="fas fa-microchip"></i> Procesador (CPU)</td>
+                <td>Procesador de 64 bits, 1 GHz</td>
+                <td>Procesador de 64 bits, 2 GHz dual-core o superior</td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-memory"></i> Memoria RAM</td>
+                <td>2 GB</td>
+                <td>4 GB o más</td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-hard-drive"></i> Almacenamiento</td>
+                <td>20 GB de espacio libre</td>
+                <td>100 GB o más (SSD recomendado)</td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-display"></i> Tarjeta Gráfica</td>
+                <td>Resolución mínima 1024×768</td>
+                <td>GPU con aceleración 3D, resolución 1920×1080+</td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-compact-disc"></i> Medio de instalación</td>
+                <td>USB de 4 GB o DVD</td>
+                <td>USB de 8 GB o superior</td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-wifi"></i> Conectividad</td>
+                <td>Opcional (para actualizaciones)</td>
+                <td>Conexión a Internet recomendada</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         7. APLICACIONES INCLUIDAS
+         ============================================ -->
+    <section class="section section--alt" id="aplicaciones">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Software</span>
+          <h2 class="section__title">Aplicaciones Incluidas</h2>
+          <div class="section__divider"></div>
+          <p class="section__description">
+            Linux Mint viene preparado con un conjunto completo de aplicaciones para cubrir
+            las necesidades cotidianas desde la primera instalación.
+          </p>
+        </div>
+
+        <div class="apps__grid">
+          <article class="app-card fade-in">
+            <div class="app-card__icon app-card__icon--firefox">
+              <i class="fab fa-firefox-browser"></i>
+            </div>
+            <h3>Firefox</h3>
+            <p>Navegador web de código abierto con énfasis en privacidad, rendimiento y estándares web modernos.</p>
+          </article>
+          <article class="app-card fade-in">
+            <div class="app-card__icon app-card__icon--libreoffice">
+              <i class="fas fa-file-lines"></i>
+            </div>
+            <h3>LibreOffice</h3>
+            <p>Suite ofimática completa con procesador de textos, hojas de cálculo, presentaciones y más.</p>
+          </article>
+          <article class="app-card fade-in">
+            <div class="app-card__icon app-card__icon--software">
+              <i class="fas fa-box-open"></i>
+            </div>
+            <h3>Gestor de Software</h3>
+            <p>Centro de aplicaciones intuitivo para instalar, actualizar y gestionar software de forma segura.</p>
+          </article>
+          <article class="app-card fade-in">
+            <div class="app-card__icon app-card__icon--media">
+              <i class="fas fa-circle-play"></i>
+            </div>
+            <h3>Reproductores Multimedia</h3>
+            <p>Celluloid (reproductor de video) y Rhythmbox (reproductor de música) con soporte de códecs.</p>
+          </article>
+          <article class="app-card fade-in">
+            <div class="app-card__icon app-card__icon--admin">
+              <i class="fas fa-screwdriver-wrench"></i>
+            </div>
+            <h3>Herramientas de Administración</h3>
+            <p>Utilidades para gestión de usuarios, redes, impresoras, actualizaciones y configuración del sistema.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         8. SEGURIDAD
+         ============================================ -->
+    <section class="section" id="seguridad">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Protección</span>
+          <h2 class="section__title">Seguridad en Linux Mint</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="security__grid">
+          <article class="security-card fade-in">
+            <div class="security-card__number">01</div>
+            <div class="security-card__content">
+              <h3><i class="fas fa-user-lock"></i> Gestión de Permisos</h3>
+              <p>
+                Linux implementa un modelo de permisos granular donde cada usuario opera con privilegios
+                limitados. Las tareas administrativas requieren autenticación mediante <code>sudo</code>,
+                reduciendo el riesgo de modificaciones no autorizadas del sistema.
+              </p>
+            </div>
+          </article>
+          <article class="security-card fade-in">
+            <div class="security-card__number">02</div>
+            <div class="security-card__content">
+              <h3><i class="fas fa-arrows-rotate"></i> Actualizaciones del Sistema</h3>
+              <p>
+                El Gestor de Actualizaciones de Linux Mint clasifica las actualizaciones por nivel de
+                seguridad, permitiendo al usuario decidir cuándo aplicar cambios. Los parches de seguridad
+                se distribuyen rápidamente a través de repositorios oficiales.
+              </p>
+            </div>
+          </article>
+          <article class="security-card fade-in">
+            <div class="security-card__number">03</div>
+            <div class="security-card__content">
+              <h3><i class="fas fa-bug-slash"></i> Menor Exposición a Malware</h3>
+              <p>
+                La arquitectura de Linux, combinada con su menor cuota de mercado en escritorio y la
+                necesidad de permisos explícitos para ejecutar software, hace que sea significativamente
+                menos vulnerable a virus y malware que otros sistemas operativos.
+              </p>
+            </div>
+          </article>
+          <article class="security-card fade-in">
+            <div class="security-card__number">04</div>
+            <div class="security-card__content">
+              <h3><i class="fas fa-warehouse"></i> Repositorios Oficiales</h3>
+              <p>
+                Todo el software disponible a través del Gestor de Software proviene de repositorios
+                verificados y mantenidos por la comunidad Debian/Ubuntu/Mint, garantizando integridad
+                y ausencia de software malicioso en las fuentes oficiales.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         9. VENTAJAS Y DESVENTAJAS
+         ============================================ -->
+    <section class="section section--alt" id="ventajas-desventajas">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Análisis</span>
+          <h2 class="section__title">Ventajas y Desventajas</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="pros-cons fade-in">
+          <div class="pros-cons__column pros-cons__column--pros">
+            <h3><i class="fas fa-thumbs-up"></i> Ventajas</h3>
+            <ul>
+              <li>Completamente gratuito y libre</li>
+              <li>Interfaz intuitiva y amigable</li>
+              <li>Excelente estabilidad y rendimiento</li>
+              <li>Alta personalización del entorno</li>
+              <li>Bajo consumo de recursos</li>
+              <li>Comunidad activa y documentación extensa</li>
+              <li>Actualizaciones de seguridad regulares</li>
+              <li>No requiere antivirus en la mayoría de casos</li>
+            </ul>
+          </div>
+          <div class="pros-cons__column pros-cons__column--cons">
+            <h3><i class="fas fa-thumbs-down"></i> Desventajas</h3>
+            <ul>
+              <li>Menor compatibilidad con software propietario (Adobe, algunos juegos)</li>
+              <li>Curva de aprendizaje para usuarios de Windows</li>
+              <li>Soporte limitado para hardware muy reciente</li>
+              <li>Algunas aplicaciones profesionales no están disponibles</li>
+              <li>Configuración manual ocasional para periféricos específicos</li>
+              <li>Menor oferta de soporte técnico comercial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         10. COMPARACIÓN CON WINDOWS
+         ============================================ -->
+    <section class="section" id="comparacion">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Comparativa</span>
+          <h2 class="section__title">Linux Mint vs Windows</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="comparison fade-in">
+          <div class="comparison__header">
+            <div class="comparison__col-label"></div>
+            <div class="comparison__col comparison__col--mint">
+              <i class="fab fa-linux"></i> Linux Mint
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <i class="fab fa-windows"></i> Windows
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-dollar-sign"></i> Costo</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--excellent">Gratuito</span>
+              <p>Sin licencias ni costos ocultos</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--poor">De pago</span>
+              <p>Licencia de ~$139 USD (Home)</p>
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-shield-halved"></i> Seguridad</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--excellent">Alta</span>
+              <p>Permisos granulares, poco malware</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--moderate">Moderada</span>
+              <p>Objetivo frecuente de malware</p>
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-gauge-high"></i> Rendimiento</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--excellent">Excelente</span>
+              <p>Ligero, rápido en hardware modesto</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--moderate">Variable</span>
+              <p>Requiere más recursos con el tiempo</p>
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-palette"></i> Personalización</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--excellent">Total</span>
+              <p>Control completo del entorno</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--moderate">Limitada</span>
+              <p>Opciones restringidas por el sistema</p>
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-microchip"></i> Consumo de Recursos</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--excellent">Bajo</span>
+              <p>~800 MB RAM (Cinnamon)</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--poor">Alto</span>
+              <p>~2-4 GB RAM en reposo</p>
+            </div>
+          </div>
+
+          <div class="comparison__row">
+            <div class="comparison__label"><i class="fas fa-hand-pointer"></i> Facilidad de Uso</div>
+            <div class="comparison__col comparison__col--mint">
+              <span class="rating rating--good">Buena</span>
+              <p>Intuitivo tras adaptación inicial</p>
+            </div>
+            <div class="comparison__col comparison__col--windows">
+              <span class="rating rating--excellent">Excelente</span>
+              <p>Familiar para la mayoría de usuarios</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         11. GALERÍA
+         ============================================ -->
+    <section class="section section--alt" id="galeria">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Visual</span>
+          <h2 class="section__title">Galería de Linux Mint</h2>
+          <div class="section__divider"></div>
+          <p class="section__description">
+            Capturas simuladas que representan la interfaz y experiencia visual de Linux Mint con Cinnamon.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item fade-in" data-caption="Escritorio Cinnamon">
+            <div class="mock-screen mock-screen--desktop">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-screen__content">
+                <div class="mock-icon"></div>
+                <div class="mock-icon"></div>
+                <div class="mock-icon"></div>
+                <div class="mock-icon"></div>
+              </div>
+              <div class="mock-screen__taskbar">
+                <div class="mock-taskbar__start"></div>
+                <div class="mock-taskbar__apps"></div>
+                <div class="mock-taskbar__tray"></div>
+              </div>
+            </div>
+            <figcaption>Escritorio Cinnamon</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in" data-caption="Gestor de Software">
+            <div class="mock-screen mock-screen--software">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-screen__content mock-screen__content--list">
+                <div class="mock-list-item"></div>
+                <div class="mock-list-item"></div>
+                <div class="mock-list-item"></div>
+                <div class="mock-list-item"></div>
+                <div class="mock-list-item"></div>
+              </div>
+            </div>
+            <figcaption>Gestor de Software</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in" data-caption="Terminal">
+            <div class="mock-screen mock-screen--terminal">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-screen__content mock-screen__content--terminal">
+                <div class="mock-terminal-line">$ sudo apt update</div>
+                <div class="mock-terminal-line mock-terminal-line--output">Leyendo lista de paquetes...</div>
+                <div class="mock-terminal-line">$ neofetch</div>
+                <div class="mock-terminal-line mock-terminal-line--output">OS: Linux Mint 22</div>
+                <div class="mock-terminal-line mock-terminal-line--cursor">$ _</div>
+              </div>
+            </div>
+            <figcaption>Terminal</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in" data-caption="Configuración del Sistema">
+            <div class="mock-screen mock-screen--settings">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-screen__content mock-screen__content--settings">
+                <div class="mock-sidebar"></div>
+                <div class="mock-settings-panel">
+                  <div class="mock-settings-row"></div>
+                  <div class="mock-settings-row"></div>
+                  <div class="mock-settings-row"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Configuración del Sistema</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in" data-caption="LibreOffice Writer">
+            <div class="mock-screen mock-screen--writer">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-screen__content mock-screen__content--writer">
+                <div class="mock-toolbar"></div>
+                <div class="mock-document">
+                  <div class="mock-text-line"></div>
+                  <div class="mock-text-line mock-text-line--short"></div>
+                  <div class="mock-text-line"></div>
+                  <div class="mock-text-line mock-text-line--medium"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>LibreOffice Writer</figcaption>
+          </figure>
+
+          <figure class="gallery__item fade-in" data-caption="Navegador Firefox">
+            <div class="mock-screen mock-screen--browser">
+              <div class="mock-screen__bar"></div>
+              <div class="mock-browser-bar">
+                <div class="mock-url-bar"></div>
+              </div>
+              <div class="mock-screen__content mock-screen__content--browser">
+                <div class="mock-web-block"></div>
+                <div class="mock-web-block mock-web-block--small"></div>
+              </div>
+            </div>
+            <figcaption>Navegador Firefox</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         12. CONCLUSIÓN
+         ============================================ -->
+    <section class="section" id="conclusion">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Resumen</span>
+          <h2 class="section__title">Conclusión</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="conclusion__content fade-in">
+          <div class="conclusion__icon">
+            <i class="fab fa-linux"></i>
+          </div>
+          <div class="conclusion__text">
+            <p>
+              Linux Mint se ha consolidado como una de las distribuciones GNU/Linux más populares y
+              accesibles del mundo. Su combinación de <strong>estabilidad</strong>, <strong>facilidad
+              de uso</strong> y <strong>software libre</strong> lo convierte en una alternativa real y
+              viable a los sistemas operativos propietarios para uso doméstico, académico y profesional.
+            </p>
+            <p>
+              En un contexto donde la privacidad digital, la sostenibilidad tecnológica y el acceso
+              equitativo a la informática son cada vez más relevantes, Linux Mint representa un modelo
+              de desarrollo colaborativo que empodera a los usuarios y fomenta la innovación abierta.
+            </p>
+            <p>
+              Ya sea para revitalizar un equipo antiguo, aprender sobre sistemas operativos, o adoptar
+              una plataforma libre en el día a día, Linux Mint ofrece una puerta de entrada amable y
+              poderosa al universo del software libre.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         13. REFERENCIAS
+         ============================================ -->
+    <section class="section section--alt" id="referencias">
+      <div class="container">
+        <div class="section__header fade-in">
+          <span class="section__tag">Bibliografía</span>
+          <h2 class="section__title">Referencias</h2>
+          <div class="section__divider"></div>
+          <p class="section__description">Formato APA 7ª edición</p>
+        </div>
+
+        <div class="references fade-in">
+          <ol class="references__list">
+            <li class="references__item">
+              Linux Mint. (2024). <em>Official Linux Mint website</em>. https://linuxmint.com
+            </li>
+            <li class="references__item">
+              Linux Mint. (2024). <em>Linux Mint user guide</em>. https://linuxmint.com/documentation.php
+            </li>
+            <li class="references__item">
+              Canonical Ltd. (2024). <em>Ubuntu documentation</em>. https://ubuntu.com/documentation
+            </li>
+            <li class="references__item">
+              The Debian Project. (2024). <em>Debian GNU/Linux</em>. https://www.debian.org
+            </li>
+            <li class="references__item">
+              DistroWatch. (2024). <em>Linux Mint</em>. https://distrowatch.com/linuxmint
+            </li>
+            <li class="references__item">
+              Free Software Foundation. (2024). <em>What is free software?</em>. https://www.gnu.org/philosophy/free-sw.html
+            </li>
+            <li class="references__item">
+              Lefebvre, C. (2024). <em>Linux Mint blog</em>. https://blog.linuxmint.com
+            </li>
+            <li class="references__item">
+              Arch Linux Wiki. (2024). <em>Desktop environment</em>. https://wiki.archlinux.org/title/Desktop_environment
+            </li>
+          </ol>
+          <p class="references__note">
+            <i class="fas fa-info-circle"></i>
+            Nota: Las referencias deben verificarse y completarse con la fecha de acceso correspondiente
+            según los requisitos de la institución académica.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <i class="fab fa-linux"></i>
+        <span>Linux Mint — Proyecto Educativo</span>
+      </div>
+      <p class="footer__copy">
+        &copy; 2026 Presentación Universitaria. Contenido con fines educativos.
+      </p>
+      <div class="footer__links">
+        <a href="https://linuxmint.com" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-external-link-alt"></i> Sitio Oficial
+        </a>
+        <a href="https://forums.linuxmint.com" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-comments"></i> Foros
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante: volver al inicio -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver al inicio">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>
